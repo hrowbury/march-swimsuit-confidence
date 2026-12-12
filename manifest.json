@@ -1,0 +1,16 @@
+{
+  "name": "March Swimsuit Confidence",
+  "short_name": "March Confidence",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#9b3f72",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
